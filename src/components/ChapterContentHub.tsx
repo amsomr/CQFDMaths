@@ -130,7 +130,7 @@ export function ChapterContentHub({ chapter, level, branch }: ChapterContentHubP
 
           {chapter.lessons.length === 0 ? (
             <div className="p-8 rounded-[12px] bg-white border border-[#0F172A]/10 text-center text-[#64748B]">
-              Leçons en cours de numérisation par Prof. Jamaa Aknari.
+              Leçons en cours de numérisation par Coach Jamaa Aknari.
             </div>
           ) : (
             chapter.lessons.map((lesson, idx) => (

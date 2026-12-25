@@ -67,19 +67,19 @@ export default function VideosPage() {
           </a>
         </div>
 
-        <VideoGalleryJsonLd videos={YOUTUBE_VIDEOS} />
+        {YOUTUBE_VIDEOS.length > 0 && <VideoGalleryJsonLd videos={YOUTUBE_VIDEOS} />}
 
         {/* AI Citability & Video Pedagogy Target */}
         <div className="p-6 sm:p-8 rounded-[16px] bg-white border border-[#0F172A]/10 shadow-2xs space-y-3">
           <div className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-[#CC0000]">
             <span className="w-2 h-2 rounded-full bg-[#CC0000]" />
-            <span>Vidéothèque Officielle • Prof. Jamaa Aknari</span>
+            <span>Vidéothèque Officielle • Coach Jamaa Aknari</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-[#0F172A] tracking-tight">
-            Quels sont les avantages des cours vidéo au tableau virtuel de Prof. Jamaa Aknari ?
+            Quels sont les avantages des cours vidéo au tableau virtuel de Coach Jamaa Aknari ?
           </h2>
           <p className="text-base text-[#334155] leading-relaxed">
-            Les cours vidéo du Professeur Jamaa Aknari sur la chaîne YouTube @JamaaAknari reproduisent l&apos;expérience d&apos;une salle de classe d&apos;excellence grâce à un tableau virtuel haute définition. Chaque notion du programme marocain de mathématiques y est décortiquée avec une double exigence : la rigueur formelle de la démonstration mathématique en français et l&apos;éclairage intuitif des difficultés par des explications orales claires complétées d&apos;astuces en Darija. Les vidéos couvrent les chapitres fondamentaux du Lycée (continuité, dérivation, calcul intégral, nombres complexes, géométrie dans l&apos;espace) ainsi que les corrigés détaillés des annales du Baccalauréat national. Disponibles en accès libre et 100% gratuit, ces supports audiovisuels permettent à chaque élève de revoir les étapes de résolution à son rythme.
+            Les cours vidéo du Coach Jamaa Aknari sur la chaîne YouTube {SITE_CONFIG.youtube.channelHandle} reproduisent l&apos;expérience d&apos;une salle de classe grâce à un tableau virtuel haute définition. Chaque notion du programme marocain de mathématiques y est décortiquée avec une double exigence : la rigueur formelle de la démonstration mathématique en français et l&apos;éclairage intuitif des difficultés par des explications orales claires complétées d&apos;astuces en Darija. Les vidéos couvrent les chapitres fondamentaux du Lycée (continuité, dérivation, calcul intégral, nombres complexes, géométrie dans l&apos;espace) ainsi que les corrigés détaillés des annales du Baccalauréat national. Disponibles en accès libre et 100% gratuit, ces supports audiovisuels permettent à chaque élève de revoir les étapes de résolution à son rythme.
           </p>
         </div>
 
@@ -130,16 +130,51 @@ export default function VideosPage() {
 
         </div>
 
-        {/* Video Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {filteredVideos.map((video) => (
-            <VideoCard
-              key={video.id}
-              video={video}
-              onPlay={(v) => setActiveModalVideo(v)}
-            />
-          ))}
-        </div>
+        {/* Video Cards Grid or Empty State */}
+        {YOUTUBE_VIDEOS.length === 0 ? (
+          <div className="p-10 sm:p-14 rounded-[16px] bg-white border border-[#0F172A]/10 text-center space-y-4 shadow-2xs">
+            <div className="w-12 h-12 mx-auto rounded-full bg-red-50 border border-red-200 flex items-center justify-center">
+              <Youtube className="w-6 h-6 fill-[#CC0000]" />
+            </div>
+            <h2 className="text-xl sm:text-2xl font-black text-[#0F172A]">
+              Les vidéos sont en cours de publication
+            </h2>
+            <p className="text-sm sm:text-base text-[#475569] max-w-lg mx-auto leading-relaxed">
+              Nous mettons actuellement en ligne les cours vidéo et corrections d&apos;examens du Coach Jamaa Aknari. En attendant, tous les cours écrits, séries d&apos;exercices et annales du Bac restent disponibles gratuitement.
+            </p>
+            <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href="/cours"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] text-sm font-bold bg-[#1D4ED8] hover:bg-[#1E40AF] text-white transition-colors"
+              >
+                <span>Parcourir les cours</span>
+              </a>
+              <a
+                href={SITE_CONFIG.youtube.channelUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] text-sm font-bold border border-[#0F172A]/15 text-[#0F172A] hover:bg-[#FAF9F5] transition-colors"
+              >
+                <span>Visiter la chaîne YouTube</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        ) : filteredVideos.length === 0 ? (
+          <div className="p-10 rounded-[16px] bg-white border border-[#0F172A]/10 text-center text-sm text-[#475569]">
+            Aucune vidéo ne correspond à votre recherche.
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {filteredVideos.map((video) => (
+              <VideoCard
+                key={video.id}
+                video={video}
+                onPlay={(v) => setActiveModalVideo(v)}
+              />
+            ))}
+          </div>
+        )}
 
         {/* Video Player Modal */}
         {activeModalVideo && (

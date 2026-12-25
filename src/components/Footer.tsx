@@ -52,27 +52,31 @@ export function Footer() {
                 <span>YouTube</span>
               </a>
 
-              <a
-                href={SITE_CONFIG.socials.telegram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-[8px] border border-[#0F172A]/10 bg-white text-sky-600 hover:bg-[#F1F5F9] transition-colors shadow-2xs"
-                aria-label="Canal Telegram"
-                title="Canal Telegram"
-              >
-                <Send className="w-3.5 h-3.5" />
-              </a>
+              {SITE_CONFIG.socials.telegram && (
+                <a
+                  href={SITE_CONFIG.socials.telegram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 rounded-[8px] border border-[#0F172A]/10 bg-white text-sky-600 hover:bg-[#F1F5F9] transition-colors shadow-2xs"
+                  aria-label="Canal Telegram"
+                  title="Canal Telegram"
+                >
+                  <Send className="w-3.5 h-3.5" />
+                </a>
+              )}
 
-              <a
-                href={SITE_CONFIG.socials.whatsappCommunity}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-[8px] border border-[#0F172A]/10 bg-white text-emerald-600 hover:bg-[#F1F5F9] transition-colors shadow-2xs"
-                aria-label="Communauté WhatsApp"
-                title="Communauté WhatsApp"
-              >
-                <MessageCircle className="w-3.5 h-3.5" />
-              </a>
+              {SITE_CONFIG.socials.whatsappCommunity && (
+                <a
+                  href={SITE_CONFIG.socials.whatsappCommunity}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 rounded-[8px] border border-[#0F172A]/10 bg-white text-emerald-600 hover:bg-[#F1F5F9] transition-colors shadow-2xs"
+                  aria-label="Communauté WhatsApp"
+                  title="Communauté WhatsApp"
+                >
+                  <MessageCircle className="w-3.5 h-3.5" />
+                </a>
+              )}
 
               <a
                 href={`mailto:${SITE_CONFIG.socials.email}`}
@@ -151,11 +155,11 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Group 4: Le Professeur & Contact */}
+          {/* Group 4: Le Coach & Contact */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] mb-4 flex items-center gap-1.5">
               <Compass className="w-3.5 h-3.5 text-[#1D4ED8]" />
-              Professeur
+              Coach
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-sm text-[#475569]">
               <li>
@@ -199,7 +203,7 @@ export function Footer() {
               Espace Bac
             </Link>
             <Link href="/a-propos" className="hover:text-[#1D4ED8] transition-colors">
-              Le Professeur
+              Le Coach
             </Link>
           </div>
         </div>

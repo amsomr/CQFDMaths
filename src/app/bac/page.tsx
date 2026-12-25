@@ -119,7 +119,7 @@ export default function BacRevisionPage() {
       category: isCorrige ? 'corrige' : 'examen',
       fileUrl: targetUrl,
       solutionUrl: exam.correctionPdfUrl,
-      source: 'CQFDMaths — Prof. Jamaa Aknari (Annales Nationales)'
+      source: 'CQFDMaths — Coach Jamaa Aknari (Annales Nationales)'
     });
     setIsModalOpen(true);
   };
@@ -130,7 +130,7 @@ export default function BacRevisionPage() {
       title,
       category,
       fileUrl,
-      source: 'CQFDMaths — Prof. Jamaa Aknari'
+      source: 'CQFDMaths — Coach Jamaa Aknari'
     });
     setIsModalOpen(true);
   };
@@ -225,7 +225,7 @@ export default function BacRevisionPage() {
             Comment réviser les examens nationaux du Baccalauréat de Mathématiques au Maroc ?
           </h2>
           <p className="text-base text-[#334155] leading-relaxed">
-            La préparation de l&apos;épreuve de mathématiques du Baccalauréat marocain (coefficient 9 en Sciences Mathématiques et coefficient 7 en Sciences Expérimentales PC/SVT) exige une maîtrise des annales officielles combinée à une rigueur de rédaction impeccable. Sur CQFDMaths, les élèves disposent des 89 sujets officiels des examens nationaux de 2008 à 2025 (sessions normales et sessions de rattrapage), tous assortis de corrigés détaillés étape par étape et de vidéos explicatives animées par le Professeur Jamaa Aknari. Les sessions couvrent l&apos;analyse approfondie (continuité, dérivation, calcul intégral, équations différentielles), les nombres complexes, les structures algébriques, les probabilités et la géométrie dans l&apos;espace. S&apos;entraîner sur ces archives en conditions réelles permet de développer les automatismes requis et de maximiser la note finale pour l&apos;accès aux classes préparatoires (CPGE) et aux facultés de médecine.
+            La préparation de l&apos;épreuve de mathématiques du Baccalauréat marocain (coefficient 9 en Sciences Mathématiques et coefficient 7 en Sciences Expérimentales PC/SVT) exige une maîtrise des annales officielles combinée à une rigueur de rédaction impeccable. Sur CQFDMaths, les élèves disposent des 89 sujets officiels des examens nationaux de 2008 à 2025 (sessions normales et sessions de rattrapage), tous assortis de corrigés détaillés étape par étape et de vidéos explicatives animées par le Coach Jamaa Aknari. Les sessions couvrent l&apos;analyse approfondie (continuité, dérivation, calcul intégral, équations différentielles), les nombres complexes, les structures algébriques, les probabilités et la géométrie dans l&apos;espace. S&apos;entraîner sur ces archives en conditions réelles permet de développer les automatismes requis et de maximiser la note finale pour l&apos;accès aux classes préparatoires (CPGE) et aux facultés de médecine.
           </p>
         </section>
 
@@ -448,7 +448,7 @@ export default function BacRevisionPage() {
                       {simili.title}
                     </h3>
                     <p className="text-xs text-[#64748B]">
-                      {simili.source || 'CQFDMaths — Prof. Jamaa Aknari'}
+                      {simili.source || 'CQFDMaths — Coach Jamaa Aknari'}
                     </p>
                   </div>
 

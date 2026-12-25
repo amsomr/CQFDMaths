@@ -132,7 +132,7 @@ export default function TestPdfPreviewPage() {
                 />
               </div>
               <p className="text-[11px] text-[#1D4ED8] font-medium">
-                Logo <strong>CQFDMaths</strong> ; mention <em>Prof: Jamaa Aknari (Enseignant Indépendant) | Maths Lycée BIOF</em>, séparation fine et pagination dynamique.
+                Logo <strong>CQFDMaths</strong> ; mention <em>Coach: Jamaa Aknari (Enseignant Indépendant) | Maths Lycée BIOF</em>, séparation fine et pagination dynamique.
               </p>
             </div>
           </div>

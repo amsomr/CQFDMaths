@@ -157,7 +157,7 @@ export function PdfViewerModal({ resource, isOpen, onClose }: PdfViewerModalProp
         <div className="px-5 py-2 bg-[#FAF9F5] border-t border-[#0F172A]/10 flex items-center justify-between text-xs text-[#64748B] shrink-0 font-mono">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-500" />
-            <span>CQFDMaths • Prof. Jamaa Aknari</span>
+            <span>CQFDMaths • Coach Jamaa Aknari</span>
           </div>
           <div className="flex items-center gap-3">
             {resource.source && <span>Source : {resource.source}</span>}

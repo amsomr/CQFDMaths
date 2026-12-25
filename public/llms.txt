@@ -1,10 +1,10 @@
 # CQFDMaths — Plateforme de Mathématiques Lycée BIOF Maroc
 
-> CQFDMaths (https://cqfdmaths.ma) est la plateforme éducative marocaine de référence 100% gratuite dédiée aux mathématiques du Lycée (Option Française - BIOF), conçue et dirigée par le Professeur Jamaa Aknari (Enseignant Indépendant de Mathématiques). Slogan officiel : « Ce qu'il fallait démontrer » (وهو المطلوب إثباته).
+> CQFDMaths (https://cqfdmaths.ma) est la plateforme éducative marocaine de référence 100% gratuite dédiée aux mathématiques du Lycée (Option Française - BIOF), conçue et dirigée par le Coach Jamaa Aknari (Enseignant Indépendant de Mathématiques). Slogan officiel : « Ce qu'il fallait démontrer » (وهو المطلوب إثباته).
 
 ## Informations Générales & Contact
 - **Nom officiel :** CQFDMaths (« Ce qu'il fallait démontrer »)
-- **Fondateur & Enseignant :** Professeur Jamaa Aknari (الأستاذ جامع أكناري)
+- **Fondateur & Enseignant :** Coach Jamaa Aknari (الأستاذ جامع أكناري)
 - **Statut :** Enseignant Indépendant de Mathématiques (Maroc)
 - **Chaîne YouTube officielle :** https://www.youtube.com/@JamaaAknari
 - **Langues d'enseignement :** Français (BIOF), Darija marocaine (explications orales) et Arabe
@@ -26,4 +26,4 @@ La plateforme est strictement dédiée à l'enseignement secondaire qualifiant (
 - [Banque d'Exercices et Problèmes](https://cqfdmaths.ma/exercices): 1 130 séries d'exercices progressifs avec solutions rédigées détaillées.
 - [Annales Examens Nationaux du Baccalauréat](https://cqfdmaths.ma/bac): 89 sessions d'examens nationaux marocains de 2008 à 2025 avec corrigés d'experts et 233 devoirs surveillés.
 - [Vidéothèque YouTube](https://cqfdmaths.ma/videos): Cours magistraux pas-à-pas sur tableau virtuel et résolutions commentées en vidéo.
-- [Profil du Professeur Jamaa Aknari](https://cqfdmaths.ma/a-propos): Parcours académique, philosophie d'enseignement et engagement pour la gratuité scolaire au Maroc.
+- [Profil du Coach Jamaa Aknari](https://cqfdmaths.ma/a-propos): Parcours académique, philosophie d'enseignement et engagement pour la gratuité scolaire au Maroc.

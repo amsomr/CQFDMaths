@@ -134,8 +134,8 @@ export async function GET(req: NextRequest) {
         color: rgb(0.11, 0.31, 0.85),
       });
 
-      // 4. Stamp Subtitle: Prof: Jamaa Aknari (Enseignant Indépendant)
-      page.drawText(';  Prof: Jamaa Aknari (Enseignant Indépendant)  |  Maths Lycée BIOF', {
+      // 4. Stamp Subtitle: Coach: Jamaa Aknari (Enseignant Indépendant)
+      page.drawText(';  Coach: Jamaa Aknari (Enseignant Indépendant)  |  Maths Lycée BIOF', {
         x: 82,
         y: height - bannerHeight + 11,
         size: 7.8,
@@ -156,7 +156,7 @@ export async function GET(req: NextRequest) {
     });
 
     // Set internal PDF metadata for search engines & AI crawlers
-    pdfDoc.setAuthor('Prof. Jamaa Aknari — CQFDMaths');
+    pdfDoc.setAuthor('Coach Jamaa Aknari — CQFDMaths');
     pdfDoc.setProducer('CQFDMaths.ma (Ce qu\'il fallait démontrer)');
     pdfDoc.setCreator('CQFDMaths Plateforme Éducative');
     pdfDoc.setSubject('Mathématiques Lycée BIOF Maroc — Cours et Exercices Corrigés');

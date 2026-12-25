@@ -23,7 +23,7 @@ async function runAllTests() {
   console.log('1. Checking Homepage (Hero, Level Selector, Popular Chapters, FAQs)...');
   const home = await testFetch('/');
   assert.ok(home.text.includes('CQFDMaths'), 'Homepage should contain site name');
-  assert.ok(home.text.includes('Prof. Jamaa Aknari'), 'Homepage should contain professor name');
+  assert.ok(home.text.includes('Coach Jamaa Aknari'), 'Homepage should contain coach name');
   assert.ok(home.text.includes('Choisis ton niveau') || home.text.includes('Quel est votre niveau') || home.text.includes('Quel est ton niveau'), 'Homepage should contain quick level selector');
   assert.ok(home.text.includes('100%') || home.text.includes('Gratuit'), 'Homepage should highlight 100% free value');
   assert.ok(home.text.includes('youtube.com'), 'Homepage should link to YouTube channel');
@@ -138,7 +138,7 @@ async function runAllTests() {
   const siteConfigContent = fs.readFileSync('src/data/site-config.ts', 'utf-8');
   assert.ok(home.text.includes("fallait") || home.text.includes("démontrer"), 'Slogan Fr check');
   assert.ok(siteConfigContent.includes("وهو المطلوب إثباته"), 'Slogan Ar configured in site config');
-  assert.ok(home.text.includes("Prof. Jamaa Aknari"), 'Teacher name check');
+  assert.ok(home.text.includes("Coach Jamaa Aknari"), 'Teacher name check');
   assert.ok(home.text.includes("Enseignant Indépendant") || home.text.includes("أستاذ مستقل"), 'Independent teacher title check');
   assert.ok(!home.text.includes("Lycée BIOF Maroc"), 'Must not mention Lycée BIOF Maroc as school');
   console.log('   ✅ Independent Teacher Identity & Slogan passed');

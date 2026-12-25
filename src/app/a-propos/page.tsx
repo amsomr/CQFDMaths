@@ -64,7 +64,7 @@ export default function AboutPage() {
                     {/* Central Geometric & Typography Identity */}
                     <div className="text-center space-y-3 z-10">
                       <div className="w-20 h-20 mx-auto rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-3xl font-serif text-white font-bold shadow-inner">
-                        OA
+                        JA
                       </div>
                       <div className="space-y-1">
                         <div className="text-xl font-black text-white">
@@ -132,10 +132,10 @@ export default function AboutPage() {
             <span>Biographie &amp; Rôle Pédagogique Officiel</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
-            Qui est le Professeur Jamaa Aknari ?
+            Qui est le Coach Jamaa Aknari ?
           </h2>
           <p className="text-base sm:text-lg text-[#334155] leading-relaxed">
-            Le Professeur Jamaa Aknari est un enseignant indépendant de mathématiques au Maroc, réputé pour sa pédagogie méthodique axée sur la compréhension intuitive et la rigueur formelle au niveau du Lycée BIOF. Fort de plus de 15 années d&apos;enseignement et de préparation aux concours d&apos;accès aux grandes écoles (CPGE, ENSA, ENSAM), il anime la chaîne YouTube @JamaaAknari suivie par des dizaines de milliers de lycéens marocains. À travers la plateforme éducative CQFDMaths (« Ce qu&apos;il fallait démontrer »), le Professeur Jamaa Aknari met à disposition gratuite l&apos;intégralité de ses cours magistraux, fiches de synthèse, démonstrations filmées au tableau virtuel et corrections pas-à-pas des 89 sessions d&apos;examens nationaux du Baccalauréat marocain de 2008 à 2025. Son approche combine le respect strict du programme officiel du Ministère de l&apos;Éducation Nationale et des explications claires en français complétées d&apos;astuces pratiques en Darija pour lever les blocages conceptuels.
+            Le Coach Jamaa Aknari est un enseignant indépendant de mathématiques au Maroc, réputé pour sa pédagogie méthodique axée sur la compréhension intuitive et la rigueur formelle au niveau du Lycée BIOF. Fort de plus de 15 années d&apos;enseignement et de préparation aux concours d&apos;accès aux grandes écoles (CPGE, ENSA, ENSAM), il anime la chaîne YouTube {SITE_CONFIG.youtube.channelHandle} dédiée aux lycéens marocains. À travers la plateforme éducative CQFDMaths (« Ce qu&apos;il fallait démontrer »), le Coach Jamaa Aknari met à disposition gratuite l&apos;intégralité de ses cours, fiches de synthèse et corrections pas-à-pas des 89 sessions d&apos;examens nationaux du Baccalauréat marocain de 2008 à 2025. Son approche combine le respect strict du programme officiel du Ministère de l&apos;Éducation Nationale et des explications claires en français complétées d&apos;astuces pratiques en Darija pour lever les blocages conceptuels.
           </p>
         </section>
 
@@ -188,9 +188,9 @@ export default function AboutPage() {
             </div>
 
             <div className="p-5 rounded-[12px] bg-[#FAF9F5] border border-[#0F172A]/10 space-y-2">
-              <div className="font-mono text-xs font-bold text-[#16A34A] uppercase">Évaluation des Élèves</div>
-              <div className="font-bold text-[#0F172A] text-base">Note : 4.9 / 5 (1 420 Avis)</div>
-              <div className="text-xs text-[#64748B]">98.4% de réussite aux épreuves officielles de mathématiques</div>
+              <div className="font-mono text-xs font-bold text-[#16A34A] uppercase">Accès Libre</div>
+              <div className="font-bold text-[#0F172A] text-base">100% Gratuit &amp; Sans Compte</div>
+              <div className="text-xs text-[#64748B]">Cours, séries d&apos;exercices et annales du Bac disponibles librement</div>
             </div>
           </div>
         </section>
@@ -206,7 +206,7 @@ export default function AboutPage() {
               La Méthode CQFD en 4 Étapes Fondamentales
             </h2>
             <p className="text-base text-[#475569]">
-              Conçue par le Professeur Jamaa Aknari pour garantir l&apos;obtention de la note maximale aux examens du Baccalauréat marocain.
+              Conçue par le Coach Jamaa Aknari pour garantir l&apos;obtention de la note maximale aux examens du Baccalauréat marocain.
             </p>
           </div>
 

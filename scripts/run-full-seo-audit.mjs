@@ -154,7 +154,7 @@ async function auditSite() {
       schemaFindings.push({
         title: 'Entité Auteur / Organisme manquante dans le schéma',
         severity: 'Medium',
-        description: 'L\'enseignant Prof. Jamaa Aknari n\'est pas formellement déclaré comme auteur de référence.',
+        description: 'L\'enseignant Coach Jamaa Aknari n\'est pas formellement déclaré comme auteur de référence.',
         recommendation: 'Ajouter l\'entité Person avec sameAs vers YouTube.',
       });
       schemaScore -= 10;
@@ -323,7 +323,7 @@ Score : **${contentScore}/100**
 
 ## Points Forts
 - Alignement sémantique parfait sur le programme marocain BIOF (Tronc Commun, 1ère Bac, 2ème Bac).
-- E-E-A-T fort grâce à la mise en avant de l'identité de l'enseignant **Prof. Jamaa Aknari** avec vidéos méthodologiques et conseils spécifiques en Darija.
+- E-E-A-T fort grâce à la mise en avant de l'identité de l'enseignant **Coach Jamaa Aknari** avec vidéos méthodologiques et conseils spécifiques en Darija.
 - 1 130 séries d'exercices et 89 examens nationaux (2008–2025) structurés et interconnectés avec les cours.
 - Zéro Collège : ciblage rigoureux des requêtes lycée à forte valeur ajoutée (*TVI, Arithmétique dans Z, Complexes, Intégrales*).
 
@@ -399,7 +399,7 @@ ${geoFindings.map(f => `### [${f.severity}] ${f.title}\n${f.description}\n\n**Re
         weight: '23%',
         what_works: [
           'Alignement ministériel marocain BIOF rigoureux',
-          'Expertise démontrée par Prof. Jamaa Aknari',
+          'Expertise démontrée par Coach Jamaa Aknari',
           '1 130 séries d\'exercices et 89 examens nationaux interconnectés',
           'Vidéos pédagogiques intégrées'
         ],
@@ -463,7 +463,7 @@ ${geoFindings.map(f => `### [${f.severity}] ${f.title}\n${f.description}\n\n**Re
           name: 'Phase 3 : Autorité & Réseau Externe',
           timeframe: 'Mois 1',
           items: [
-            'Lier le domaine officiel cqfdmaths.ma dans la description de la chaîne YouTube de Prof. Jamaa Aknari',
+            'Lier le domaine officiel cqfdmaths.ma dans la description de la chaîne YouTube de Coach Jamaa Aknari',
             'Déployer la Search Console Google et soumettre le sitemap.xml',
             'Configurer IndexNow pour la soumission instantanée des nouvelles leçons à Bing & Copilot'
           ]
@@ -487,7 +487,7 @@ ${geoFindings.map(f => `### [${f.severity}] ${f.title}\n${f.description}\n\n**Re
 **Date de l'audit :** ${new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}  
 **Score de Santé SEO Global :** **${overallScore}/100 (Excellente Maturité)**  
 **Type d'activité :** Plateforme Éducative & Marque Personnelle (EdTech Maths BIOF)  
-**Enseignant Référent :** Prof. Jamaa Aknari (Enseignant Indépendant de Mathématiques)  
+**Enseignant Référent :** Coach Jamaa Aknari (Enseignant Indépendant de Mathématiques)  
 
 ---
 
@@ -563,7 +563,7 @@ ${geoFindings.map(f => `### [${f.severity}] ${f.title}\n${f.description}\n\n**Re
 3. Activer IndexNow pour notifier les moteurs à chaque nouveau corrigé publié.
 
 ### 🌐 Phase 3 : Backlinks & Autorité Organique (Mois 1)
-1. Ajouter le lien officiel \`https://cqfdmaths.ma\` dans les bannières et descriptions YouTube de Prof. Jamaa Aknari.
+1. Ajouter le lien officiel \`https://cqfdmaths.ma\` dans les bannières et descriptions YouTube de Coach Jamaa Aknari.
 2. Partager les corrigés d'examens nationaux dans les groupes d'entraide Facebook et Telegram de lycéens BIOF.
 `,
     'utf-8'

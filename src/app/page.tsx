@@ -39,8 +39,8 @@ const HOME_FAQS = [
     answer: "Absolument. Les 82 chapitres, les séries d'exercices et les corrigés détaillés respectent rigoureusement les directives et cadres de référence d'évaluation du Ministère de l'Éducation Nationale marocain."
   },
   {
-    question: "Qui est le Professeur Jamaa Aknari ?",
-    answer: "Prof. Jamaa Aknari (الأستاذ جامع أكناري) est un enseignant indépendant de mathématiques reconnu pour sa pédagogie rigoureuse et accessible. Il partage ses cours et résolutions méthodologiques d'examens sur sa chaîne YouTube officielle et sur CQFDMaths."
+    question: "Qui est le Coach Jamaa Aknari ?",
+    answer: "Coach Jamaa Aknari (الأستاذ جامع أكناري) est un enseignant indépendant de mathématiques reconnu pour sa pédagogie rigoureuse et accessible. Il partage ses cours et résolutions méthodologiques d'examens sur sa chaîne YouTube officielle et sur CQFDMaths."
   },
   {
     question: "Comment consulter les séries d'exercices et annales du Bac en PDF ?",
@@ -66,7 +66,7 @@ export default function HomePage() {
     return true;
   });
 
-  const featuredVideo = YOUTUBE_VIDEOS[0];
+  const featuredVideo = YOUTUBE_VIDEOS[0] ?? null;
   const sideVideos = YOUTUBE_VIDEOS.slice(1, 4);
 
   return (
@@ -82,15 +82,11 @@ export default function HomePage() {
             {/* Left Column (~58%): Bold Typography & Context */}
             <div className="lg:col-span-7 space-y-6">
               
-              {/* Eyebrow contextual line with Social Proof & Rating */}
+              {/* Contextual line */}
               <div className="flex flex-wrap items-center gap-3">
                 <div className="inline-flex items-center gap-2.5 font-mono text-xs font-bold uppercase tracking-widest text-[#1D4ED8]">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#1D4ED8]" />
                   <span>Mathématiques BIOF • Lycée Marocain</span>
-                </div>
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-bold font-sans shadow-2xs">
-                  <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
-                  <span>4.9 / 5 (1 420 lycéens accompagnés)</span>
                 </div>
               </div>
 
@@ -327,8 +323,9 @@ export default function HomePage() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────────────────────
-          4. FEATURED VIDEO SECTION (REAL YOUTUBE LEARNING ENGINE)
+          4. FEATURED VIDEO SECTION (rendered only when verified videos exist)
           ───────────────────────────────────────────────────────────────────────── */}
+      {featuredVideo && (
       <section className="py-12 sm:py-16 bg-white border-y border-[#0F172A]/08">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           
@@ -483,6 +480,7 @@ export default function HomePage() {
 
         </div>
       </section>
+      )}
 
       {/* ─────────────────────────────────────────────────────────────────────────
           5. BAC REVISION SECTION (DATA-DRIVEN EXAM YEAR — SCALED EXAM PAPER)
@@ -824,7 +822,7 @@ export default function HomePage() {
               Qu&apos;est-ce que CQFDMaths et quelle est sa méthode pédagogique ?
             </h3>
             <p className="text-base text-[#334155] leading-relaxed">
-              CQFDMaths (cqfdmaths.ma) est une plateforme éducative marocaine en accès libre dédiée aux mathématiques du Lycée (Option Française - BIOF), fondée et animée par le Professeur Jamaa Aknari. Elle propose un accompagnement académique complet pour le Tronc Commun Scientifique, la 1ère Année Bac et la 2ème Année Bac (filières Sciences Mathématiques A &amp; B, Sciences Physiques et SVT). La plateforme regroupe 82 chapitres conformes au programme ministériel marocain, plus de 1 130 séries d&apos;exercices d&apos;entraînement avec corrigés détaillés, ainsi que l&apos;intégralité des 89 sessions d&apos;examens nationaux du Baccalauréat de 2008 à 2025. Conçue pour démocratiser la réussite scolaire et l&apos;accès aux grandes écoles d&apos;ingénieurs (CPGE, ENSA, ENSAM), CQFDMaths allie rigueur des démonstrations mathématiques et explications pédagogiques claires enrichies d&apos;astuces méthodologiques.
+              CQFDMaths (cqfdmaths.ma) est une plateforme éducative marocaine en accès libre dédiée aux mathématiques du Lycée (Option Française - BIOF), fondée et animée par le Coach Jamaa Aknari. Elle propose un accompagnement académique complet pour le Tronc Commun Scientifique, la 1ère Année Bac et la 2ème Année Bac (filières Sciences Mathématiques A &amp; B, Sciences Physiques et SVT). La plateforme regroupe 82 chapitres conformes au programme ministériel marocain, plus de 1 130 séries d&apos;exercices d&apos;entraînement avec corrigés détaillés, ainsi que l&apos;intégralité des 89 sessions d&apos;examens nationaux du Baccalauréat de 2008 à 2025. Conçue pour démocratiser la réussite scolaire et l&apos;accès aux grandes écoles d&apos;ingénieurs (CPGE, ENSA, ENSAM), CQFDMaths allie rigueur des démonstrations mathématiques et explications pédagogiques claires enrichies d&apos;astuces méthodologiques.
             </p>
           </div>
 

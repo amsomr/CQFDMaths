@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     'cours maths maroc',
     'exercices corriges maths 2 bac',
     'examen national maths maroc',
-    'professeur jamaa aknari',
+    'coach jamaa aknari',
     'sciences maths',
     'sciences physiques biof',
     'tronc commun scientifique',

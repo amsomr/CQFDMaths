@@ -56,20 +56,24 @@ export async function generateMetadata({ params }: LessonPageProps) {
 
   return {
     title: `${lesson.title} — Cours Officiel & Exercices Corrigés | ${SITE_CONFIG.name}`,
-    description: `${lesson.summary.slice(0, 160)}... Cours 100% gratuit de mathématiques conforme au cadre de référence officiel avec vidéo YouTube et fiches d'exercices.`,
+    description: `${lesson.summary.slice(0, 160)}... Cours 100% gratuit de mathématiques conforme au cadre de référence officiel avec fiches d'exercices.`,
     keywords: lesson.seoKeywords.join(', '),
     openGraph: {
       title: `${lesson.title} — ${SITE_CONFIG.name}`,
       description: lesson.summary,
       type: 'article',
-      images: [
-        {
-          url: `https://img.youtube.com/vi/${lesson.youtubeVideoId}/maxresdefault.jpg`,
-          width: 1280,
-          height: 720,
-          alt: lesson.title,
-        },
-      ],
+      ...(lesson.youtubeVideoId
+        ? {
+            images: [
+              {
+                url: `https://img.youtube.com/vi/${lesson.youtubeVideoId}/maxresdefault.jpg`,
+                width: 1280,
+                height: 720,
+                alt: lesson.title,
+              },
+            ],
+          }
+        : {}),
     },
   };
 }
@@ -168,34 +172,36 @@ export default async function LessonPage({ params }: LessonPageProps) {
           </section>
         )}
 
-        {/* 3. EMBEDDED YOUTUBE LESSON PLAYER */}
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0F172A] flex items-center gap-2.5">
-              <Youtube className="w-6 h-6 fill-[#CC0000]" />
-              <span>Explication Vidéo Magistrale</span>
-            </h2>
-            {lesson.youtubePlaylistId && (
-              <a
-                href={`https://youtube.com/playlist?list=${lesson.youtubePlaylistId}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs text-[#1D4ED8] hover:underline flex items-center gap-1 font-bold"
-              >
-                <span>Playlist complète du chapitre</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            )}
-          </div>
+        {/* 3. EMBEDDED YOUTUBE LESSON PLAYER (rendered only when a verified video ID is set) */}
+        {lesson.youtubeVideoId && (
+          <section className="space-y-4">
+            <div className="flex items-center justify-between">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#0F172A] flex items-center gap-2.5">
+                <Youtube className="w-6 h-6 fill-[#CC0000]" />
+                <span>Explication Vidéo Magistrale</span>
+              </h2>
+              {lesson.youtubePlaylistId && (
+                <a
+                  href={`https://youtube.com/playlist?list=${lesson.youtubePlaylistId}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-[#1D4ED8] hover:underline flex items-center gap-1 font-bold"
+                >
+                  <span>Playlist complète du chapitre</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
+            </div>
 
-          <div className="rounded-[16px] overflow-hidden border border-[#0F172A]/15 shadow-md bg-white">
-            <YouTubeFacade
-              videoId={lesson.youtubeVideoId}
-              title={lesson.title}
-              showSubscribeBadge={true}
-            />
-          </div>
-        </section>
+            <div className="rounded-[16px] overflow-hidden border border-[#0F172A]/15 shadow-md bg-white">
+              <YouTubeFacade
+                videoId={lesson.youtubeVideoId}
+                title={lesson.title}
+                showSubscribeBadge={true}
+              />
+            </div>
+          </section>
+        )}
 
         {/* 4. ESSENTIAL FORMULAS (KATEX) */}
         {lesson.keyFormulas.length > 0 && (
@@ -444,7 +450,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
               Vous préparez vos examens ?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 max-w-lg leading-relaxed">
-              Abonnez-vous à la chaîne officielle de Prof. Jamaa Aknari pour ne manquer aucun direct de révision et recevoir les corrigés des annales nationales.
+              Abonnez-vous à la chaîne officielle de Coach Jamaa Aknari pour ne manquer aucun direct de révision et recevoir les corrigés des annales nationales.
             </p>
           </div>
           <a

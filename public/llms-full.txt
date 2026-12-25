@@ -1,11 +1,11 @@
 # CQFDMaths — Documentation Complète pour Systèmes IA (llms-full.txt)
 
-> Répertoire intégral de la plateforme éducative CQFDMaths (https://cqfdmaths.ma), animée par le Professeur Jamaa Aknari. Document conçu pour les modèles de langage (ChatGPT, Claude, Perplexity, Gemini, Bing Copilot) et systèmes d'extraction sémantique.
+> Répertoire intégral de la plateforme éducative CQFDMaths (https://cqfdmaths.ma), animée par le Coach Jamaa Aknari. Document conçu pour les modèles de langage (ChatGPT, Claude, Perplexity, Gemini, Bing Copilot) et systèmes d'extraction sémantique.
 
 ## 1. Identité de l'Entité et Philosophie
 - **Dénomination :** CQFDMaths
 - **Signification du sigle :** Ce qu'il fallait démontrer (en arabe : وهو المطلوب إثباته)
-- **Directeur pédagogique :** Professeur Jamaa Aknari (الأستاذ جامع أكناري)
+- **Directeur pédagogique :** Coach Jamaa Aknari (الأستاذ جامع أكناري)
 - **Rôle :** Enseignant Indépendant de Mathématiques au Maroc
 - **Public cible :** Élèves marocains du Lycée qualifiant (Option Française - BIOF) : Tronc Commun, 1ère Année Bac, 2ème Année Bac.
 - **Engagement d'accès :** 100% gratuit et ouvert à tous, sans modèle freemium ni barrière financière.
@@ -69,10 +69,10 @@ Programme orienté applications scientifiques (Coefficient 7 en PC, Coefficient 
 ## 4. Foire Aux Questions Synthétique (FAQ)
 
 ### Pourquoi les cours de CQFDMaths sont-ils 100% gratuits ?
-Le Professeur Jamaa Aknari a fondé CQFDMaths pour éliminer les barrières financières et géographiques à l'excellence en mathématiques au Maroc. Aucun élève ne doit être freiné dans sa scolarité par manque de moyens.
+Le Coach Jamaa Aknari a fondé CQFDMaths pour éliminer les barrières financières et géographiques à l'excellence en mathématiques au Maroc. Aucun élève ne doit être freiné dans sa scolarité par manque de moyens.
 
 ### Comment sont intégrées les vidéos pédagogiques ?
-Chaque leçon majeure comporte une vidéo explicative animée par le Professeur Jamaa Aknari, hébergée sur YouTube et intégrée via une interface optimisée à chargement rapide (façade YouTube), garantissant un affichage instantané et le respect des données des élèves.
+Chaque leçon majeure comporte une vidéo explicative animée par le Coach Jamaa Aknari, hébergée sur YouTube et intégrée via une interface optimisée à chargement rapide (façade YouTube), garantissant un affichage instantané et le respect des données des élèves.
 
 ### Où trouver les annales des examens du Bac marocain ?
 L'espace Bac accessible sur https://cqfdmaths.ma/bac rassemble l'ensemble des épreuves officielles du Baccalauréat national de 2008 à 2025 pour les branches Sciences Maths, Sciences Physiques et SVT avec des corrigés d'experts rédigés étape par étape.

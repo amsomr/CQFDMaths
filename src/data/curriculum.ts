@@ -40,7 +40,7 @@ export const CURRICULUM_LEVELS: Level[] = [
                 category: 'cours',
                 fileUrl: '/test/cqfdmaths_cours_clean.pdf',
                 pagesCount: 17,
-                source: 'Prof. Jamaa Aknari',
+                source: 'Coach Jamaa Aknari',
               },
               {
                 id: 'res-lim-resume-01',
@@ -57,7 +57,7 @@ export const CURRICULUM_LEVELS: Level[] = [
                 fileUrl: '/test/cqfdmaths_serie_clean.pdf',
                 solutionUrl: '/test/cqfdmaths_serie_clean.pdf',
                 difficulty: 'moyen',
-                source: 'CQFDMaths — Prof. Jamaa Aknari',
+                source: 'CQFDMaths — Coach Jamaa Aknari',
               },
               {
                 id: 'res-lim-serie-02',
@@ -88,8 +88,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'limites-et-continuite',
                 chapterTitle: 'Limites et Continuité',
                 estimatedMinutes: 45,
-                youtubeVideoId: 'mRk4_s9U2pE',
-                youtubePlaylistId: 'PLmaths_2bac_sm_analyse',
                 summary: 'La continuité est le socle de toute l\'analyse en 2ème Bac. Le Théorème des Valeurs Intermédiaires (TVI) et son corollaire pour les fonctions strictement monotones sont au cœur de quasiment tous les sujets de l\'Examen National marocain pour prouver l\'existence et l\'unicité d\'une solution f(x) = 0.',
                 summaryAr: 'يعد مفهوم الاتصال حجر الزاوية في تحليل السنة الثانية باكالوريا. تعتبر مبرهنة القيم الوسيطية ونتيجتها المباشرة للدوال الرتيبة قطباً أساسياً في امتحانات الباكالوريا لإثبات وجود وحدانية الحل للمعادلة f(x) = 0.',
                 objectives: [
@@ -170,8 +168,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                     question: 'Soit la fonction $f$ définie sur $[1, 2]$ par $f(x) = x^4 - 2x^2 - 2$.\n1. Démontrer que l\'équation $f(x) = 0$ admet une unique racine réelle $\\alpha$ sur $[1, 2]$.\n2. Donner un encadrement de $\\alpha$ d\'amplitude $0.25$ par la méthode de dichotomie.',
                     hint: 'Calcule d\'abord la dérivée $f\'(x)$ sur $[1, 2]$ pour étudier son signe. Pour la dichotomie, calcule le milieu de l\'intervalle $m_1 = 1.5$.',
                     solution: '1. $f$ est polynomiale donc continue sur $[1, 2]$. Pour $x \\in ]1, 2[$, $f\'(x) = 4x^3 - 4x = 4x(x^2 - 1)$. Comme $x > 1$, $x^2 - 1 > 0$, donc $f\'(x) > 0$. $f$ est strictement croissante.\nDe plus, $f(1) = 1 - 2 - 2 = -3 < 0$ et $f(2) = 16 - 8 - 2 = 6 > 0$. Comme $f(1) \\cdot f(2) < 0$, il existe un unique $\\alpha \\in ]1, 2[$ tel que $f(\\alpha) = 0$.\n\n2. **Dichotomie :**\n- Milieu $m_1 = 1.5$ : $f(1.5) = (1.5)^4 - 2(1.5)^2 - 2 = 5.0625 - 4.5 - 2 = -1.4375 < 0$.\nComme $f(1.5) < 0$ et $f(2) > 0$, on a $\\alpha \\in ]1.5, 2[$.\n- Milieu suivant $m_2 = 1.75$ : $f(1.75) \\approx 9.3789 - 6.125 - 2 = 1.2539 > 0$.\nComme $f(1.5) < 0$ et $f(1.75) > 0$, on obtient l\'encadrement souhaité : $1.5 < \\alpha < 1.75$, d\'amplitude $1.75 - 1.5 = 0.25$.',
-                    videoSolutionId: 'mRk4_s9U2pE',
-                    videoTimestamp: '14:20',
                     proTipDarija: 'فالديكوطومي (Dichotomie) متضيعش الوقت فالحساب الطويل باليد، استعمل الآلة الحاسبة العلمية كازيو باش تخرج الصور بسرعة وبلا أخطاء حسابية.'
                   },
                   {
@@ -186,9 +182,7 @@ export const CURRICULUM_LEVELS: Level[] = [
                     points: 3,
                     question: 'Soit $g(x) = \\frac{x}{\\sqrt{1 + x^2}}$ définie sur $\\mathbb{R}$.\n1. Montrer que $g$ est une bijection de $\\mathbb{R}$ vers un intervalle $J$ à déterminer.\n2. Expliciter la formule de $g^{-1}(x)$ pour tout $x \\in J$.',
                     hint: 'Montre que $g$ est strictement croissante en calculant $g\'(x)$. Calcule les limites en $\\pm\\infty$ pour déterminer l\'intervalle image $J$. Résous ensuite l\'équation $y = g(x)$ avec l\'inconnue $x$.',
-                    solution: '1. $g$ est dérivable sur $\\mathbb{R}$ comme quotient de fonctions dérivables avec un dénominateur strictement positif.\n$g\'(x) = \\frac{\\sqrt{1+x^2} - x \\cdot \\frac{2x}{2\\sqrt{1+x^2}}}{1 + x^2} = \\frac{1+x^2 - x^2}{(1+x^2)^{3/2}} = \\frac{1}{(1+x^2)^{3/2}} > 0$.\n$g$ est continue et strictement croissante sur $\\mathbb{R}$.\nLimites : $\\lim_{x \\to +\\infty} g(x) = 1$ et $\\lim_{x \\to -\\infty} g(x) = -1$.\nDonc $g$ réalise une bijection de $\\mathbb{R}$ vers $J = ]-1, 1[$.\n\n2. Soit $y \\in ]-1, 1[$ et $x \\in \\mathbb{R}$.\n$y = \\frac{x}{\\sqrt{1+x^2}} \\implies y^2 = \\frac{x^2}{1+x^2} \\implies y^2(1+x^2) = x^2 \\implies x^2(1 - y^2) = y^2$.\nComme $y \\in ]-1, 1[$, $1 - y^2 > 0$, d\'où $x^2 = \\frac{y^2}{1 - y^2}$.\nPuisque $x$ et $y$ ont le même signe ($g(x)$ et $x$ ont le même signe), on en déduit :\n$x = \\frac{y}{\\sqrt{1 - y^2}}$.\nAinsi, pour tout $x \\in ]-1, 1[$, $g^{-1}(x) = \\frac{x}{\\sqrt{1 - x^2}}$.',
-                    videoSolutionId: 'mRk4_s9U2pE',
-                    videoTimestamp: '28:45'
+                    solution: '1. $g$ est dérivable sur $\\mathbb{R}$ comme quotient de fonctions dérivables avec un dénominateur strictement positif.\n$g\'(x) = \\frac{\\sqrt{1+x^2} - x \\cdot \\frac{2x}{2\\sqrt{1+x^2}}}{1 + x^2} = \\frac{1+x^2 - x^2}{(1+x^2)^{3/2}} = \\frac{1}{(1+x^2)^{3/2}} > 0$.\n$g$ est continue et strictement croissante sur $\\mathbb{R}$.\nLimites : $\\lim_{x \\to +\\infty} g(x) = 1$ et $\\lim_{x \\to -\\infty} g(x) = -1$.\nDonc $g$ réalise une bijection de $\\mathbb{R}$ vers $J = ]-1, 1[$.\n\n2. Soit $y \\in ]-1, 1[$ et $x \\in \\mathbb{R}$.\n$y = \\frac{x}{\\sqrt{1+x^2}} \\implies y^2 = \\frac{x^2}{1+x^2} \\implies y^2(1+x^2) = x^2 \\implies x^2(1 - y^2) = y^2$.\nComme $y \\in ]-1, 1[$, $1 - y^2 > 0$, d\'où $x^2 = \\frac{y^2}{1 - y^2}$.\nPuisque $x$ et $y$ ont le même signe ($g(x)$ et $x$ ont le même signe), on en déduit :\n$x = \\frac{y}{\\sqrt{1 - y^2}}$.\nAinsi, pour tout $x \\in ]-1, 1[$, $g^{-1}(x) = \\frac{x}{\\sqrt{1 - x^2}}$.'
                   }
                 ],
                 downloadableResource: {
@@ -209,7 +203,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'limites-et-continuite',
                 chapterTitle: 'Limites et Continuité',
                 estimatedMinutes: 50,
-                youtubeVideoId: 'k7gW3QZp914',
                 summary: 'Guide exhaustif des 4 formes indéterminées classiques (0/0, ∞/∞, 0×∞, +∞-∞) et des méthodes expertes : expression conjuguée, factorisation par le terme prépondérant, taux d\'accroissement et limites trigonométriques usuelles.',
                 objectives: [
                   'Identifier immédiatement le type de forme indéterminée',
@@ -310,7 +303,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'nombres-complexes',
                 chapterTitle: 'Nombres Complexes',
                 estimatedMinutes: 55,
-                youtubeVideoId: 'V9dE7uM2w8Q',
                 summary: 'Les nombres complexes constituent un exercice obligatoire et très rentable à l\'examen national (3 à 3.5 points). Maîtrise les passages entre forme cartésienne, trigonométrique et exponentielle.',
                 objectives: [
                   'Calculer le module et l\'argument principal d\'un nombre complexe',
@@ -361,9 +353,7 @@ export const CURRICULUM_LEVELS: Level[] = [
                     points: 3.5,
                     question: 'Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$ :\n1. Résoudre dans $\\mathbb{C}$ l\'équation : $z^2 - 2\\sqrt{3} z + 4 = 0$.\n2. Écrire les solutions sous forme exponentielle.\n3. Soit $R$ la rotation de centre $O$ et d\'angle $\\frac{\\pi}{3}$. Déterminer l\'affixe du point $B$, image du point $A$ d\'affixe $z_A = \\sqrt{3} + i$ par $R$.',
                     hint: 'Calcule $\\Delta = b^2 - 4ac$. Pour la rotation, utilise l\'écriture complexe $z\' - \\omega = e^{i\\theta}(z - \\omega)$.',
-                    solution: '1. $\\Delta = (-2\\sqrt{3})^2 - 4(1)(4) = 12 - 16 = -4 = (2i)^2$.\nLes solutions sont : $z_1 = \\frac{2\\sqrt{3} - 2i}{2} = \\sqrt{3} - i$ et $z_2 = \\overline{z_1} = \\sqrt{3} + i$.\n\n2. Pour $z_2 = \\sqrt{3} + i$ :\n$|z_2| = \\sqrt{(\\sqrt{3})^2 + 1^2} = \\sqrt{4} = 2$.\n$z_2 = 2\\left(\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i\\right) = 2 e^{i\\frac{\\pi}{6}}$.\nPour $z_1 = \\overline{z_2} = 2 e^{-i\\frac{\\pi}{6}}$.\n\n3. L\'écriture complexe de la rotation $R(O, \\pi/3)$ est : $z\' = e^{i\\frac{\\pi}{3}} z$.\nDonc $z_B = e^{i\\frac{\\pi}{3}} \\cdot z_A = e^{i\\frac{\\pi}{3}} \\cdot 2 e^{i\\frac{\\pi}{6}} = 2 e^{i(\\frac{\\pi}{3} + \\frac{\\pi}{6})} = 2 e^{i\\frac{\\pi}{2}} = 2i$.\nL\'affixe de $B$ est $z_B = 2i$.',
-                    videoSolutionId: 'V9dE7uM2w8Q',
-                    videoTimestamp: '18:10'
+                    solution: '1. $\\Delta = (-2\\sqrt{3})^2 - 4(1)(4) = 12 - 16 = -4 = (2i)^2$.\nLes solutions sont : $z_1 = \\frac{2\\sqrt{3} - 2i}{2} = \\sqrt{3} - i$ et $z_2 = \\overline{z_1} = \\sqrt{3} + i$.\n\n2. Pour $z_2 = \\sqrt{3} + i$ :\n$|z_2| = \\sqrt{(\\sqrt{3})^2 + 1^2} = \\sqrt{4} = 2$.\n$z_2 = 2\\left(\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i\\right) = 2 e^{i\\frac{\\pi}{6}}$.\nPour $z_1 = \\overline{z_2} = 2 e^{-i\\frac{\\pi}{6}}$.\n\n3. L\'écriture complexe de la rotation $R(O, \\pi/3)$ est : $z\' = e^{i\\frac{\\pi}{3}} z$.\nDonc $z_B = e^{i\\frac{\\pi}{3}} \\cdot z_A = e^{i\\frac{\\pi}{3}} \\cdot 2 e^{i\\frac{\\pi}{6}} = 2 e^{i(\\frac{\\pi}{3} + \\frac{\\pi}{6})} = 2 e^{i\\frac{\\pi}{2}} = 2i$.\nL\'affixe de $B$ est $z_B = 2i$.'
                   }
                 ],
                 seoKeywords: ['nombres complexes 2 bac maroc', 'exercices nombres complexes corriges', 'rotation plan complexe']
@@ -415,7 +405,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'calcul-integral',
                 chapterTitle: 'Calcul Intégral',
                 estimatedMinutes: 50,
-                youtubeVideoId: 'U_5e_Ld48Vw',
                 summary: 'L\'intégration par parties (IPP) est l\'outil roi pour calculer les intégrales mêlant polynômes, logarithmes et exponentielles.',
                 objectives: [
                   'Choisir judicieusement u(x) et v\'(x) avec la règle ALPES',
@@ -611,7 +600,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'fonction-exponentielle-et-ln',
                 chapterTitle: 'Fonctions Logarithme et Exponentielle',
                 estimatedMinutes: 50,
-                youtubeVideoId: 'fJ9rUzIMcZQ',
                 summary: 'La fonction exponentielle est au centre du problème d\'analyse du Baccalauréat National (souvent noté sur 10 à 11 points). Sa maîtrise est la clé de voûte de la note finale.',
                 objectives: [
                   'Connaître par cœur les limites usuelles et croissances comparées',
@@ -662,9 +650,7 @@ export const CURRICULUM_LEVELS: Level[] = [
                     points: 5,
                     question: 'Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = (x - 2) e^x + x$.\n1. Déterminer $\\lim_{x \\to -\\infty} f(x)$ et montrer que la droite $(\\Delta) : y = x$ est une asymptote oblique à $(\\mathcal{C}_f)$ au voisinage de $-\\infty$.\n2. Étudier la position relative de $(\\mathcal{C}_f)$ par rapport à $(\\Delta)$ sur $\\mathbb{R}$.\n3. Calculer $f\'(x)$ et montrer que $f\'(x) = (x - 1) e^x + 1$.\n4. En déduire le sens de variation de $f$.',
                     hint: 'Pour l\'asymptote oblique, calcule $\\lim_{x \\to -\\infty} [f(x) - x]$. Pour la position relative, étudie le signe de la différence $f(x) - x = (x-2)e^x$.',
-                    solution: '1. $\\lim_{x \\to -\\infty} f(x) : f(x) = x e^x - 2e^x + x$.\nComme $\\lim_{x \\to -\\infty} x e^x = 0$ et $\\lim_{x \\to -\\infty} e^x = 0$, et $\\lim_{x \\to -\\infty} x = -\\infty$, on a $\\lim_{x \\to -\\infty} f(x) = -\\infty$.\nPour l\'asymptote : $f(x) - x = (x - 2) e^x$.\n$\\lim_{x \\to -\\infty} (f(x) - x) = \\lim_{x \\to -\\infty} (x e^x - 2e^x) = 0 - 0 = 0$.\nDonc la droite $(\\Delta) : y = x$ est bien une asymptote oblique à $(\\mathcal{C}_f)$ au voisinage de $-\\infty$.\n\n2. Position relative : signe de $f(x) - x = (x - 2) e^x$.\nComme $e^x > 0$ pour tout $x \\in \\mathbb{R}$, le signe de la différence est exactement celui de $(x - 2)$ :\n- Pour $x < 2$ : $f(x) - x < 0 \\implies (\\mathcal{C}_f)$ est au-dessous de $(\\Delta)$.\n- Pour $x > 2$ : $f(x) - x > 0 \\implies (\\mathcal{C}_f)$ est au-dessus de $(\\Delta)$.\n- Pour $x = 2$ : $(\\mathcal{C}_f)$ et $(\\Delta)$ se coupent au point de coordonnées $(2, 2)$.\n\n3. Dérivée : $f(x) = (x - 2) e^x + x$.\n$f\'(x) = (x - 2)\' e^x + (x - 2)(e^x)\' + 1 = 1 \\cdot e^x + (x - 2) e^x + 1 = (1 + x - 2) e^x + 1 = (x - 1) e^x + 1$.\n\n4. Variations : On sait que $(x - 1) e^x \\ge -1$ (minimum atteint en 0 car $((x-1)e^x)\' = x e^x$), donc $f\'(x) \\ge 0$ pour tout $x$. $f$ est strictement croissante sur $\\mathbb{R}$.',
-                    videoSolutionId: 'fJ9rUzIMcZQ',
-                    videoTimestamp: '21:15'
+                    solution: '1. $\\lim_{x \\to -\\infty} f(x) : f(x) = x e^x - 2e^x + x$.\nComme $\\lim_{x \\to -\\infty} x e^x = 0$ et $\\lim_{x \\to -\\infty} e^x = 0$, et $\\lim_{x \\to -\\infty} x = -\\infty$, on a $\\lim_{x \\to -\\infty} f(x) = -\\infty$.\nPour l\'asymptote : $f(x) - x = (x - 2) e^x$.\n$\\lim_{x \\to -\\infty} (f(x) - x) = \\lim_{x \\to -\\infty} (x e^x - 2e^x) = 0 - 0 = 0$.\nDonc la droite $(\\Delta) : y = x$ est bien une asymptote oblique à $(\\mathcal{C}_f)$ au voisinage de $-\\infty$.\n\n2. Position relative : signe de $f(x) - x = (x - 2) e^x$.\nComme $e^x > 0$ pour tout $x \\in \\mathbb{R}$, le signe de la différence est exactement celui de $(x - 2)$ :\n- Pour $x < 2$ : $f(x) - x < 0 \\implies (\\mathcal{C}_f)$ est au-dessous de $(\\Delta)$.\n- Pour $x > 2$ : $f(x) - x > 0 \\implies (\\mathcal{C}_f)$ est au-dessus de $(\\Delta)$.\n- Pour $x = 2$ : $(\\mathcal{C}_f)$ et $(\\Delta)$ se coupent au point de coordonnées $(2, 2)$.\n\n3. Dérivée : $f(x) = (x - 2) e^x + x$.\n$f\'(x) = (x - 2)\' e^x + (x - 2)(e^x)\' + 1 = 1 \\cdot e^x + (x - 2) e^x + 1 = (1 + x - 2) e^x + 1 = (x - 1) e^x + 1$.\n\n4. Variations : On sait que $(x - 1) e^x \\ge -1$ (minimum atteint en 0 car $((x-1)e^x)\' = x e^x$), donc $f\'(x) \\ge 0$ pour tout $x$. $f$ est strictement croissante sur $\\mathbb{R}$.'
                   }
                 ],
                 seoKeywords: ['cours fonction exponentielle 2 bac pc', 'exercice type bac exponentielle', 'asymptote oblique exponentielle']
@@ -1069,7 +1055,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'notions-de-logique',
                 chapterTitle: 'Notions de Logique',
                 estimatedMinutes: 40,
-                youtubeVideoId: 'k7gW3QZp914',
                 summary: 'La logique mathématique est le langage de démonstration universel. Apprends à rédiger un raisonnement par récurrence, par l\'absurde ou par disjonction de cas avec une rigueur irréprochable.',
                 objectives: [
                   'Utiliser avec précision les quantificateurs $\\forall$ et $\\exists$',
@@ -1267,7 +1252,6 @@ export const CURRICULUM_LEVELS: Level[] = [
                 chapterSlug: 'arithmetique-dans-n',
                 chapterTitle: 'Arithmétique dans N',
                 estimatedMinutes: 35,
-                youtubeVideoId: 'mRk4_s9U2pE',
                 summary: 'L\'arithmétique dans N introduit la rigueur de la preuve par les nombres entiers : parité, diviseurs, multiples et décomposition en facteurs premiers.',
                 objectives: [
                   'Maîtriser les propriétés de parité (pairs et impairs)',

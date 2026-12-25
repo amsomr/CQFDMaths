@@ -170,7 +170,7 @@ for (const b of rawData) {
           category,
           fileUrl: `/api/pdf?id=${item.elementId}`,
           ...(solutionUrl ? { solutionUrl } : {}),
-          source: 'CQFDMaths — Prof. Jamaa Aknari',
+          source: 'CQFDMaths — Coach Jamaa Aknari',
         });
       }
     } else {
@@ -243,7 +243,7 @@ for (const b of rawData) {
             branchId,
             levelId,
             fileUrl: `/api/pdf?id=${item.elementId}`,
-            source: 'CQFDMaths — Prof. Jamaa Aknari',
+            source: 'CQFDMaths — Coach Jamaa Aknari',
           });
         }
       } else if (titleNorm.includes('devoir') || titleNorm.includes('controle')) {
@@ -257,7 +257,7 @@ for (const b of rawData) {
             levelId,
             semester: sem,
             fileUrl: `/api/pdf?id=${item.elementId}`,
-            source: 'CQFDMaths — Prof. Jamaa Aknari',
+            source: 'CQFDMaths — Coach Jamaa Aknari',
           });
         }
       }
