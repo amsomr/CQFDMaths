@@ -24,7 +24,7 @@ export function WebSiteJsonLd() {
       sameAs: [
         SITE_CONFIG.youtube.channelUrl,
         SITE_CONFIG.socials.telegram,
-      ],
+      ].filter(Boolean),
     },
   };
 
@@ -52,17 +52,21 @@ export function LessonJsonLd({ lesson }: { lesson: Lesson }) {
       url: `${SITE_CONFIG.domain}/a-propos`,
     },
     isAccessibleForFree: true,
-    hasPart: [
-      {
-        '@type': 'VideoObject',
-        name: lesson.title,
-        description: lesson.summary,
-        thumbnailUrl: `https://img.youtube.com/vi/${lesson.youtubeVideoId}/maxresdefault.jpg`,
-        uploadDate: '2025-09-01T00:00:00Z',
-        embedUrl: `https://www.youtube-nocookie.com/embed/${lesson.youtubeVideoId}`,
-        contentUrl: `https://www.youtube.com/watch?v=${lesson.youtubeVideoId}`,
-      },
-    ],
+    ...(lesson.youtubeVideoId
+      ? {
+          hasPart: [
+            {
+              '@type': 'VideoObject',
+              name: lesson.title,
+              description: lesson.summary,
+              thumbnailUrl: `https://img.youtube.com/vi/${lesson.youtubeVideoId}/maxresdefault.jpg`,
+              uploadDate: '2025-09-01T00:00:00Z',
+              embedUrl: `https://www.youtube-nocookie.com/embed/${lesson.youtubeVideoId}`,
+              contentUrl: `https://www.youtube.com/watch?v=${lesson.youtubeVideoId}`,
+            },
+          ],
+        }
+      : {}),
   };
 
   return (
@@ -124,13 +128,13 @@ export function PersonJsonLd() {
     jobTitle: SITE_CONFIG.professor.title,
     description: SITE_CONFIG.professor.bio,
     url: `${SITE_CONFIG.domain}/a-propos`,
-    image: SITE_CONFIG.professor.photoUrl || `${SITE_CONFIG.domain}/images/prof-jamaa-aknari.png`,
+    ...(SITE_CONFIG.professor.photoUrl ? { image: SITE_CONFIG.professor.photoUrl } : {}),
     sameAs: [
       SITE_CONFIG.youtube.channelUrl,
       SITE_CONFIG.socials.telegram,
       SITE_CONFIG.socials.facebook,
       SITE_CONFIG.socials.wikidata,
-    ],
+    ].filter(Boolean),
     alumniOf: {
       '@type': 'CollegeOrUniversity',
       name: SITE_CONFIG.professor.alumniOf,
@@ -179,13 +183,6 @@ export function EducationalOrganizationJsonLd() {
     description: SITE_CONFIG.meta.defaultDescription,
     slogan: 'Ce qu\'il fallait démontrer',
     inLanguage: ['fr-MA', 'ar-MA'],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: SITE_CONFIG.stats.ratingValue,
-      reviewCount: SITE_CONFIG.stats.reviewCount,
-      bestRating: 5,
-      worstRating: 1,
-    },
     founder: {
       '@type': 'Person',
       name: SITE_CONFIG.professor.name,
@@ -195,14 +192,14 @@ export function EducationalOrganizationJsonLd() {
         SITE_CONFIG.youtube.channelUrl,
         SITE_CONFIG.socials.telegram,
         SITE_CONFIG.socials.wikidata,
-      ],
+      ].filter(Boolean),
     },
     sameAs: [
       SITE_CONFIG.youtube.channelUrl,
       SITE_CONFIG.socials.telegram,
       SITE_CONFIG.socials.facebook,
       SITE_CONFIG.socials.wikidata,
-    ],
+    ].filter(Boolean),
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', 'h2', 'p'],

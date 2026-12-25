@@ -69,7 +69,7 @@ export interface Lesson {
   chapterSlug: string;
   chapterTitle: string;
   estimatedMinutes: number;
-  youtubeVideoId: string;
+  youtubeVideoId?: string;
   youtubePlaylistId?: string;
   summary: string;
   summaryAr?: string;

@@ -1,14 +1,8 @@
 import { BacExam, DevoirSurveille, SimiliExam, BranchId, LevelId } from './types';
 import scrapedData from './scraped-exams.json';
 
-const VIDEO_SOLUTIONS_MAP: Record<string, string> = {
-  'bac-sciences-maths-2025-normale': 'mRk4_s9U2pE',
-  'bac-sciences-physiques-2025-normale': 'fJ9rUzIMcZQ',
-  'bac-sciences-maths-2024-normale': 'k7gW3QZp914',
-  'bac-sciences-physiques-2024-normale': 'V9dE7uM2w8Q',
-  'bac-sciences-physiques-2024-rattrapage': 'U_5e_Ld48Vw',
-  'bac-sciences-maths-2023-normale': 'mRk4_s9U2pE',
-};
+// Populate with real, verified YouTube correction video IDs keyed by exam.id
+const VIDEO_SOLUTIONS_MAP: Record<string, string> = {};
 
 export const BAC_EXAMS: BacExam[] = (scrapedData.exams as BacExam[]).map((exam) => ({
   ...exam,

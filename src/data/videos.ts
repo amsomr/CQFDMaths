@@ -1,112 +1,20 @@
 import { YouTubeVideo } from './types';
 
-export const YOUTUBE_VIDEOS: YouTubeVideo[] = [
-  {
-    id: 'vid-01',
-    title: 'Continuité et Théorème des Valeurs Intermédiaires (TVI) — Démonstrations & Méthodes',
-    titleAr: 'الاتصال ومبرهنة القيم الوسيطية — درس كامل مع تمارين تطبيقية',
-    levelId: '2eme-bac',
-    branchId: 'sciences-maths',
-    chapterSlug: 'limites-et-continuite',
-    topic: 'Analyse & Continuité',
-    duration: '38:15',
-    youtubeId: 'V6yixyiJcos',
-    playlistId: 'PLmaths_2bac_sm_analyse',
-    type: 'cours',
-    isPopular: true
-  },
-  {
-    id: 'vid-02',
-    title: 'Calcul de Limites & Comportement Asymptotique (Fondements de l\'Analyse)',
-    titleAr: 'حساب النهايات والمقاربات — أساسيات التحليل',
-    levelId: '2eme-bac',
-    branchId: 'sciences-maths',
-    chapterSlug: 'limites-et-continuite',
-    topic: 'Calcul de Limites',
-    duration: '21:05',
-    youtubeId: 'WUvTyaaNkzM',
-    playlistId: 'PLmaths_2bac_sm_analyse',
-    type: 'astuce',
-    isPopular: true
-  },
-  {
-    id: 'vid-03',
-    title: 'Nombres Complexes : Forme Algébrique, Trigonométrique et Formule d\'Euler',
-    titleAr: 'الأعداد العقدية : الشكل الجبري والمثلثي وصيغة أويلر',
-    levelId: '2eme-bac',
-    branchId: 'sciences-maths',
-    chapterSlug: 'nombres-complexes',
-    topic: 'Algèbre & Complexes',
-    duration: '22:40',
-    youtubeId: 'IHZwWFHWa-w',
-    playlistId: 'PLmaths_complexes',
-    type: 'cours',
-    isPopular: true
-  },
-  {
-    id: 'vid-04',
-    title: 'Calcul Intégral : Intégration par parties et calcul d\'aires sous la courbe',
-    titleAr: 'الحساب التكاملي : المكاملة بالأجزاء وحساب المساحات',
-    levelId: '2eme-bac',
-    branchId: 'sciences-physiques',
-    chapterSlug: 'calcul-integral',
-    topic: 'Intégrales & Primitives',
-    duration: '25:30',
-    youtubeId: 'FnJqaIESC2s',
-    playlistId: 'PLmaths_annales_bac',
-    type: 'cours',
-    isPopular: true
-  },
-  {
-    id: 'vid-05',
-    title: 'Méthodes de Résolution et Raisonnement Mathématique Rigoureux',
-    titleAr: 'طرق حل المسائل والاستدلال الرياضي السليم',
-    levelId: '2eme-bac',
-    branchId: 'sciences-maths',
-    chapterSlug: 'calcul-integral',
-    topic: 'Méthodes & Rigueur',
-    duration: '18:50',
-    youtubeId: 'e-5obm1G_FY',
-    type: 'astuce',
-    isPopular: false
-  },
-  {
-    id: 'vid-06',
-    title: 'Géométrie dans l\'Espace et Géométrie Vectorielle (Repères & Produit Scalaire)',
-    titleAr: 'الهندسة الفضائية والجداء السلمي في الفضاء',
-    levelId: '1ere-bac',
-    branchId: 'sciences-exp',
-    chapterSlug: 'notions-de-logique',
-    topic: 'Géométrie Vectorielle',
-    duration: '15:20',
-    youtubeId: 'rfscVS0vtbw',
-    type: 'cours',
-    isPopular: false
-  },
-  {
-    id: 'vid-07',
-    title: 'Fonctions Exponentielles et Logarithmes : Croissances Comparées',
-    titleAr: 'الدوال الأسية واللوغاريتمية والتزايد المقارن',
-    levelId: '2eme-bac',
-    branchId: 'sciences-physiques',
-    chapterSlug: 'fonction-exponentielle-et-ln',
-    topic: 'Fonctions Transcendantes',
-    duration: '22:15',
-    youtubeId: 'd4EgbgTm0Bg',
-    type: 'cours',
-    isPopular: false
-  },
-  {
-    id: 'vid-08',
-    title: 'Dérivation, Tangentes et Optimisation de Fonctions',
-    titleAr: 'الاشتقاق والمماسات ودراسة الفروع اللانهائية',
-    levelId: 'tronc-commun',
-    branchId: 'tc-sciences',
-    chapterSlug: 'limites-et-continuite',
-    topic: 'Dérivation & Étude',
-    duration: '24:10',
-    youtubeId: 'rB83DpBJQsE',
-    type: 'cours',
-    isPopular: false
-  }
-];
+/**
+ * Add verified YouTube videos here once real channel video IDs are available.
+ * Example entry:
+ * {
+ *   id: 'vid-01',
+ *   title: '...',
+ *   titleAr: '...',
+ *   levelId: '2eme-bac',
+ *   branchId: 'sciences-maths',
+ *   chapterSlug: 'limites-et-continuite',
+ *   topic: 'Analyse & Continuité',
+ *   duration: '38:15',
+ *   youtubeId: 'REAL_YOUTUBE_ID',
+ *   type: 'cours',
+ *   isPopular: true,
+ * }
+ */
+export const YOUTUBE_VIDEOS: YouTubeVideo[] = [];
