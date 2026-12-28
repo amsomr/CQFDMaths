@@ -205,7 +205,7 @@ export function Footer() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://trustedinmorocco.com/api/badge/cqfdmaths?style=minimal"
+                src="https://trustedinmorocco.com/api/badge/cqfdmaths?style=minimal&bg=FFFFFF&border=CBD5E1&text=0F172A&accent=1D4ED8"
                 alt="Trusted in Morocco — CQFDMaths"
                 width={180}
                 height={40}
