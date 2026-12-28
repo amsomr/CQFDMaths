@@ -195,7 +195,24 @@ export function Footer() {
             © {SITE_CONFIG.currentExamYear} {SITE_CONFIG.name} • {SITE_CONFIG.professor.name} — Enseignement libre et gratuit des mathématiques au Maroc.
           </p>
 
-          <div className="flex items-center gap-6 shrink-0 font-medium">
+          <div className="flex flex-wrap items-center gap-6 shrink-0 font-medium">
+            <a
+              href="https://trustedinmorocco.com/companies/cqfdmaths"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 transition-opacity hover:opacity-90"
+              aria-label="CQFDMaths sur Trusted in Morocco"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://trustedinmorocco.com/api/badge/cqfdmaths?style=minimal"
+                alt="Trusted in Morocco — CQFDMaths"
+                width={180}
+                height={40}
+                loading="lazy"
+                className="h-9 w-auto rounded"
+              />
+            </a>
             <Link href="/cours" className="hover:text-[#1D4ED8] transition-colors">
               Cours
             </Link>
